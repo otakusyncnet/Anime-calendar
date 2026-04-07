@@ -1,0 +1,2267 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Otakusync//Anime Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OtakuSync Anime Schedule
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:179813-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T040000Z
+DTEND:20260412T043000Z
+SUMMARY:Rooster Fighter - Episode 5 [Crunchyroll]
+DESCRIPTION:Title: Rooster Fighter\nFormat: TV\nStatus: Releasing\nFrequenc
+ y: Weekly\nDub/Sub: Dub/Sub\nWeekly Day: Sunday\nStarting Episode: 5\nNext 
+ Airing (ET): Sunday\, Apr 12\, 2026 12:00 AM EDT\nGenres: Action\, Adventur
+ e\, Comedy\, Supernatural\, Anthropomorphic\nTags: ⚔️ 🧭 😂 🔮\nPlatform: C
+ runchyroll\nAniList: https://anilist.co/anime/179813\nDescription: Keiji\, 
+ the neighborhood cock of the walk is more than just an ordinary rooster—he’
+ s humanity’s gr...
+URL:https://anilist.co/anime/179813
+CATEGORIES:TV,Crunchyroll,Action,Adventure,Comedy,Supernatural,Anthropomorp
+ hic
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:200930-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260528T150000Z
+DTEND:20260528T153000Z
+SUMMARY:Anal Mania Otaku to Ananie Daisuki na Ojou-sama: Kiseki no Matching
+  - Episode 2
+DESCRIPTION:Title: Anal Mania Otaku to Ananie Daisuki na Ojou-sama: Kiseki 
+ no Matching\nFormat: OVA\nStatus: Releasing\nFrequency: Weekly\nWeekly Day:
+  Thursday\nStarting Episode: 2\nNext Airing (ET): Thursday\, May 28\, 2026 
+ 11:00 AM EDT\nGenres: Hentai\nPlatform: Unknown\nAniList: https://anilist.c
+ o/anime/200930\nDescription: Based on the CG collection by Pin-Point Quick 
+ (ピンポイントクイック). Takuma Ota is a perverted anal maniac...
+URL:https://anilist.co/anime/200930
+CATEGORIES:OVA,Hentai
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:209541-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T093000Z
+DTEND:20260409T100000Z
+SUMMARY:PetitCure: Precure Fairies Season 3 - Episode 3 [YouTube]
+DESCRIPTION:Title: PetitCure: Precure Fairies Season 3\nFormat: ONA\nStatus
+ : Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStartin
+ g Episode: 3\nNext Airing (ET): Thursday\, Apr 9\, 2026 5:30 AM EDT\nGenres
+ : Fantasy\, Slice of Life\nTags: 🪄 🍃\nPlatform: YouTube\nAniList: https:/
+ /anilist.co/anime/209541\nDescription: In Season 3\, in addition to the fam
+ iliar Mysterious Amusement Park and Candy Paradise\, many new l...
+URL:https://anilist.co/anime/209541
+CATEGORIES:ONA,YouTube,Fantasy,Slice of Life
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:190143-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T150000Z
+DTEND:20260411T153000Z
+SUMMARY:Agents of the Four Seasons: Dance of Spring - Episode 3 [Crunchyrol
+ l]
+DESCRIPTION:Title: Agents of the Four Seasons: Dance of Spring\nFormat: TV\
+ nStatus: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\n
+ Starting Episode: 3\nNext Airing (ET): Saturday\, Apr 11\, 2026 11:00 AM ED
+ T\nGenres: Drama\, Fantasy\, Romance\, Urban Fantasy\nTags: 🎭 🪄 💘\nPlatf
+ orm: Crunchyroll\nAniList: https://anilist.co/anime/190143\nDescription: Wi
+ nter was once the only season in the world-but such an existence was too lo
+ nely to bear\, and so...
+URL:https://anilist.co/anime/190143
+CATEGORIES:TV,Crunchyroll,Drama,Fantasy,Romance,Urban Fantasy
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=12
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:180745-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260408T133000Z
+DTEND:20260408T140000Z
+SUMMARY:Classroom of the Elite 4th Season: Second Year\, First Semester - E
+ pisode 5 [Crunchyroll]
+DESCRIPTION:Title: Classroom of the Elite 4th Season: Second Year\, First S
+ emester\nFormat: TV\nStatus: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWe
+ ekly Day: Wednesday\nStarting Episode: 5\nNext Airing (ET): Wednesday\, Apr
+  8\, 2026 9:30 AM EDT\nGenres: Drama\, Psychological\, Suspense\, School\nT
+ ags: 🎭 🧠\nPlatform: Crunchyroll\nAniList: https://anilist.co/anime/180745
+ \nDescription: The fourth season of Youkoso Jitsuryoku Shijou Shugi no Kyou
+ shitsu e . As Ayanokouji and his clas...
+URL:https://anilist.co/anime/180745
+CATEGORIES:TV,Crunchyroll,Drama,Psychological,Suspense,School
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=12
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:210375-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260408T125500Z
+DTEND:20260408T132500Z
+SUMMARY:Daikenja Riddle no Jikan Gyakko - Episode 2
+DESCRIPTION:Title: Daikenja Riddle no Jikan Gyakko\nFormat: TV Short\nStatu
+ s: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Wednesday\nStart
+ ing Episode: 2\nNext Airing (ET): Wednesday\, Apr 8\, 2026 8:55 AM EDT\nGen
+ res: Action\, Fantasy\, Time Travel\nTags: ⚔️ 🪄\nPlatform: Unknown\nAniLis
+ t: https://anilist.co/anime/210375\nDescription: A young man named Riddle h
+ ad lost all of his friends—and the entire world—at the hands of a myste...
+URL:https://anilist.co/anime/210375
+CATEGORIES:TV Short,Action,Fantasy,Time Travel
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:173172-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260408T140000Z
+DTEND:20260408T143000Z
+SUMMARY:Dorohedoro Season 2 - Episode 4 [Crunchyroll]
+DESCRIPTION:Title: Dorohedoro Season 2\nFormat: ONA\nStatus: Releasing\nFre
+ quency: Weekly\nDub/Sub: Sub\nWeekly Day: Wednesday\nStarting Episode: 4\nN
+ ext Airing (ET): Wednesday\, Apr 8\, 2026 10:00 AM EDT\nGenres: Action\, Ad
+ venture\, Comedy\, Fantasy\, Horror\, Mystery\, Gore\, Seinen\nTags: ⚔️ 🧭 
+ 😂 🪄 👻 🕵️\nPlatform: Crunchyroll\nAniList: https://anilist.co/anime/1731
+ 72\nDescription: The second season of Dorohedoro . The anarchy continues as
+  Caiman inches closer to the truth behi...
+URL:https://anilist.co/anime/173172
+CATEGORIES:ONA,Crunchyroll,Action,Adventure,Comedy,Fantasy,Horror,Mystery,G
+ ore,Seinen
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=8
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:198939-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260408T130000Z
+DTEND:20260408T133000Z
+SUMMARY:Reborn as a Vending Machine\, I Now Wander the Dungeon Season 3 - E
+ pisode 2 [Crunchyroll]
+DESCRIPTION:Title: Reborn as a Vending Machine\, I Now Wander the Dungeon S
+ eason 3\nFormat: TV\nStatus: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWe
+ ekly Day: Wednesday\nStarting Episode: 2\nNext Airing (ET): Wednesday\, Apr
+  8\, 2026 9:00 AM EDT\nGenres: Action\, Comedy\, Fantasy\, Isekai\, Reincar
+ nation\nTags: ⚔️ 😂 🪄\nPlatform: Crunchyroll\nAniList: https://anilist.co/
+ anime/198939\nDescription: The third season of Jidou Hanbaiki ni Umarekawat
+ ta Ore wa Meikyuu wo Samayou.
+URL:https://anilist.co/anime/198939
+CATEGORIES:TV,Crunchyroll,Action,Comedy,Fantasy,Isekai,Reincarnation
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:194317-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260408T143000Z
+DTEND:20260408T150000Z
+SUMMARY:The Beginning After the End Season 2 - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: The Beginning After the End Season 2\nFormat: TV\nStatus
+ : Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Wednesday\nStarti
+ ng Episode: 2\nNext Airing (ET): Wednesday\, Apr 8\, 2026 10:30 AM EDT\nGen
+ res: Action\, Adventure\, Fantasy\, Isekai\, Reincarnation\nTags: ⚔️ 🧭 🪄\
+ nPlatform: Crunchyroll\nAniList: https://anilist.co/anime/194317\nDescripti
+ on: The second season of Saikyou no Ousama\, Nidome no Jinsei wa Nani wo Su
+ ru? Arthur faces one last m...
+URL:https://anilist.co/anime/194317
+CATEGORIES:TV,Crunchyroll,Action,Adventure,Fantasy,Isekai,Reincarnation
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:197868-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T130000Z
+DTEND:20260412T133000Z
+SUMMARY:The Food Diary of Miss Maid - Episode 3 [Crunchyroll]
+DESCRIPTION:Title: The Food Diary of Miss Maid\nFormat: ONA\nStatus: Releas
+ ing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Sunday\nStarting Episode:
+  3\nNext Airing (ET): Sunday\, Apr 12\, 2026 9:00 AM EDT\nGenres: Slice of 
+ Life\, Gourmet\nTags: 🍃\nPlatform: Crunchyroll\nAniList: https://anilist.c
+ o/anime/197868\nDescription: What’s a maid to do when she finds herself sud
+ denly stuck in Japan for a year? Eat\, of course! Fo...
+URL:https://anilist.co/anime/197868
+CATEGORIES:ONA,Crunchyroll,Slice of Life,Gourmet
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:200769-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T133000Z
+DTEND:20260411T140000Z
+SUMMARY:The strongest job is apparently not a hero or a sage\, but an appra
+ iser (provisional)! - Episode 3 [Crunchyroll]
+DESCRIPTION:Title: The strongest job is apparently not a hero or a sage\, b
+ ut an appraiser (provisional)!\nFormat: ONA\nStatus: Releasing\nFrequency: 
+ Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\nStarting Episode: 3\nNext Airin
+ g (ET): Saturday\, Apr 11\, 2026 9:30 AM EDT\nGenres: Action\, Adventure\, 
+ Comedy\, Fantasy\, Isekai\nTags: ⚔️ 🧭 😂 🪄\nPlatform: Crunchyroll\nAniLis
+ t: https://anilist.co/anime/200769\nDescription: Hibiki\, a high school stu
+ dent who was suddenly transferred to another world\, wanders alone in a v..
+ .
+URL:https://anilist.co/anime/200769
+CATEGORIES:ONA,Crunchyroll,Action,Adventure,Comedy,Fantasy,Isekai
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:201817-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260408T150000Z
+DTEND:20260408T153000Z
+SUMMARY:Always a Catch! - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: Always a Catch!\nFormat: TV\nStatus: Releasing\nFrequenc
+ y: Weekly\nDub/Sub: Sub\nWeekly Day: Wednesday\nStarting Episode: 2\nNext A
+ iring (ET): Wednesday\, Apr 8\, 2026 11:00 AM EDT\nGenres: Fantasy\, Romanc
+ e\, Comedy\nTags: 🪄 💘\nPlatform: Crunchyroll\nAniList: https://anilist.co
+ /anime/201817\nDescription: Maria\, the daughter of a duke\, grew up believ
+ ing she would one day inherit her father's dukedom....
+URL:https://anilist.co/anime/201817
+CATEGORIES:TV,Crunchyroll,Fantasy,Romance,Comedy
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:199221-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T130000Z
+DTEND:20260409T133000Z
+SUMMARY:Dr. STONE SCIENCE FUTURE Cour 3 - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: Dr. STONE SCIENCE FUTURE Cour 3\nFormat: TV\nStatus: Rel
+ easing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStarting Epi
+ sode: 2\nNext Airing (ET): Thursday\, Apr 9\, 2026 9:00 AM EDT\nGenres: Act
+ ion\, Adventure\, Comedy\, Sci-Fi\, Shounen\nTags: ⚔️ 🧭 😂 🚀\nPlatform: C
+ runchyroll\nAniList: https://anilist.co/anime/199221\nDescription: The thir
+ d and final cour of the fourth season of Dr.STONE .
+URL:https://anilist.co/anime/199221
+CATEGORIES:TV,Crunchyroll,Action,Adventure,Comedy,Sci-Fi,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:180228-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260408T150100Z
+DTEND:20260408T153100Z
+SUMMARY:Go For It\, Nakamura-kun!! - Episode 3 [Crunchyroll]
+DESCRIPTION:Title: Go For It\, Nakamura-kun!!\nFormat: ONA\nStatus: Releasi
+ ng\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Wednesday\nStarting Episod
+ e: 3\nNext Airing (ET): Wednesday\, Apr 8\, 2026 11:00 AM EDT\nGenres: Come
+ dy\, Romance\, Slice of Life\, Boys Love\, School\nTags: 😂 💘 🍃\nPlatform
+ : Crunchyroll\nAniList: https://anilist.co/anime/180228\nDescription: Okuto
+  Nakamura is a timid and gloomy-looking student who cherishes only two thin
+ gs in this world:...
+URL:https://anilist.co/anime/180228
+CATEGORIES:ONA,Crunchyroll,Comedy,Romance,Slice of Life,Boys Love,School
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:186497-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T145600Z
+DTEND:20260409T152600Z
+SUMMARY:The Ramparts of Ice - Episode 2 [Netflix]
+DESCRIPTION:Title: The Ramparts of Ice\nFormat: TV\nStatus: Releasing\nFreq
+ uency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStarting Episode: 2\nNex
+ t Airing (ET): Thursday\, Apr 9\, 2026 10:56 AM EDT\nGenres: Comedy\, Roman
+ ce\, Slice of Life\, School\nTags: 😂 💘 🍃\nPlatform: Netflix\nAniList: ht
+ tps://anilist.co/anime/186497\nDescription: Inept at dealing with people\, 
+ Koyuki Hikawa maintains a wall between herself and others. She spen...
+URL:https://anilist.co/anime/186497
+CATEGORIES:TV,Netflix,Comedy,Romance,Slice of Life,School
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:192808-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260410T130000Z
+DTEND:20260410T133000Z
+SUMMARY:An Observation Log of My Fiancée Who Calls Herself a Villainess - E
+ pisode 2 [Crunchyroll]
+DESCRIPTION:Title: An Observation Log of My Fiancée Who Calls Herself a Vil
+ lainess\nFormat: ONA\nStatus: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nW
+ eekly Day: Friday\nStarting Episode: 2\nNext Airing (ET): Friday\, Apr 10\,
+  2026 9:00 AM EDT\nGenres: Comedy\, Fantasy\, Romance\, Slice of Life\, Vil
+ lainess\nTags: 😂 🪄 💘 🍃\nPlatform: Crunchyroll\nAniList: https://anilist
+ .co/anime/192808\nDescription: For a natural genius like Crown Prince Cecil
+  Glow Alfostar\, every day is a bore. Knowledge and sk...
+URL:https://anilist.co/anime/192808
+CATEGORIES:ONA,Crunchyroll,Comedy,Fantasy,Romance,Slice of Life,Villainess
+RRULE:FREQ=WEEKLY;BYDAY=FR;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:195333-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T162800Z
+DTEND:20260409T165800Z
+SUMMARY:Haibara's Teenage New Game+ - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: Haibara's Teenage New Game+\nFormat: TV\nStatus: Releasi
+ ng\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStarting Episode
+ : 2\nNext Airing (ET): Thursday\, Apr 9\, 2026 12:28 PM EDT\nGenres: Romanc
+ e\, Slice of Life\, Comedy\, School\, Time Travel\nTags: 💘 🍃\nPlatform: C
+ runchyroll\nAniList: https://anilist.co/anime/195333\nDescription: We all h
+ ave embarrassing memories or deep regrets from high school\, right? Sociall
+ y anxious colle...
+URL:https://anilist.co/anime/195333
+CATEGORIES:TV,Crunchyroll,Romance,Slice of Life,Comedy,School,Time Travel
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:202381-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T165800Z
+DTEND:20260409T172800Z
+SUMMARY:Killed again\, Mr. Detective. - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: Killed again\, Mr. Detective.\nFormat: TV\nStatus: Relea
+ sing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStarting Episo
+ de: 2\nNext Airing (ET): Thursday\, Apr 9\, 2026 12:58 PM EDT\nGenres: Myst
+ ery\, Psychological\, Supernatural\, Romance\nTags: 🕵️ 🧠 🔮\nPlatform: Cr
+ unchyroll\nAniList: https://anilist.co/anime/202381\nDescription: Sakuya Ot
+ suki is the son of a legendary detective\, working to follow in his father'
+ s footsteps wi...
+URL:https://anilist.co/anime/202381
+CATEGORIES:TV,Crunchyroll,Mystery,Psychological,Supernatural,Romance
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:181284-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T152600Z
+DTEND:20260409T155600Z
+SUMMARY:Kirio Fan Club - Episode 2 [HIDIVE]
+DESCRIPTION:Title: Kirio Fan Club\nFormat: TV\nStatus: Releasing\nFrequency
+ : Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStarting Episode: 2\nNext Air
+ ing (ET): Thursday\, Apr 9\, 2026 11:26 AM EDT\nGenres: Comedy\, Romance\, 
+ Slice of Life\, School\nTags: 😂 💘 🍃\nPlatform: HIDIVE\nAniList: https://
+ anilist.co/anime/181284\nDescription: For Aimi and Nami\, the answer is to 
+ cry tears of joy for being able to pinpoint at a distance the...
+URL:https://anilist.co/anime/181284
+CATEGORIES:TV,HIDIVE,Comedy,Romance,Slice of Life,School
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:209940-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T165000Z
+DTEND:20260409T172000Z
+SUMMARY:Komekami! Girls - Episode 2 [YouTube]
+DESCRIPTION:Title: Komekami! Girls\nFormat: TV\nStatus: Releasing\nFrequenc
+ y: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStarting Episode: 2\nNext Ai
+ ring (ET): Thursday\, Apr 9\, 2026 12:50 PM EDT\nGenres: Comedy\nTags: 😂\n
+ Platform: YouTube\nAniList: https://anilist.co/anime/209940\nDescription: T
+ his is the story of the seven-sister unit "Komekami! Girls\," children of t
+ he rice deity\, born fr...
+URL:https://anilist.co/anime/209940
+CATEGORIES:TV,YouTube,Comedy
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:210234-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T160000Z
+DTEND:20260409T163000Z
+SUMMARY:Mamonogurai no Boukensha: Ore Dake Mamono wo Kuratte Tsuyoku Naru -
+  Episode 2
+DESCRIPTION:Title: Mamonogurai no Boukensha: Ore Dake Mamono wo Kuratte Tsu
+ yoku Naru\nFormat: TV Short\nStatus: Releasing\nFrequency: Weekly\nDub/Sub:
+  Sub\nWeekly Day: Thursday\nStarting Episode: 2\nNext Airing (ET): Thursday
+ \, Apr 9\, 2026 12:00 PM EDT\nGenres: Action\, Adventure\, Fantasy\nTags: ⚔
+ ️ 🧭 🪄\nPlatform: Unknown\nAniList: https://anilist.co/anime/210234\nDescr
+ iption: Nobody wants "Grubby Forager" Rudd on their adventuring team. His n
+ ickname—and his stench—come fr...
+URL:https://anilist.co/anime/210234
+CATEGORIES:TV Short,Action,Adventure,Fantasy
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:179950-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T153000Z
+DTEND:20260409T160000Z
+SUMMARY:Petals of Reincarnation - Episode 2 [HIDIVE]
+DESCRIPTION:Title: Petals of Reincarnation\nFormat: TV\nStatus: Releasing\n
+ Frequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStarting Episode: 2\
+ nNext Airing (ET): Thursday\, Apr 9\, 2026 11:30 AM EDT\nGenres: Action\, S
+ upernatural\, Mystery\, Reincarnation\, Shounen\nTags: ⚔️ 🔮\nPlatform: HID
+ IVE\nAniList: https://anilist.co/anime/179950\nDescription: There exists an
+  object known as the "Branch of Reincarnation" that can grant people the ta
+ lents o...
+URL:https://anilist.co/anime/179950
+CATEGORIES:TV,HIDIVE,Action,Supernatural,Mystery,Reincarnation,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=12
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:196144-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260410T143000Z
+DTEND:20260410T150000Z
+SUMMARY:SNOWBALL EARTH - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: SNOWBALL EARTH\nFormat: TV\nStatus: Releasing\nFrequency
+ : Weekly\nDub/Sub: Sub\nWeekly Day: Friday\nStarting Episode: 2\nNext Airin
+ g (ET): Friday\, Apr 10\, 2026 10:30 AM EDT\nGenres: Action\, Mecha\, Sci-F
+ i\, Adventure\, Seinen\nTags: ⚔️ 🤖 🚀\nPlatform: Crunchyroll\nAniList: htt
+ ps://anilist.co/anime/196144\nDescription: "Yukio... I'm going to make a fr
+ iend." A shy boy named Tetsuo. The only thing he had was a giant...
+URL:https://anilist.co/anime/196144
+CATEGORIES:TV,Crunchyroll,Action,Mecha,Sci-Fi,Adventure,Seinen
+RRULE:FREQ=WEEKLY;BYDAY=FR;COUNT=12
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:182205-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260410T140000Z
+DTEND:20260410T143000Z
+SUMMARY:That Time I Got Reincarnated as a Slime Season 4 - Episode 2 [Crunc
+ hyroll]
+DESCRIPTION:Title: That Time I Got Reincarnated as a Slime Season 4\nFormat
+ : TV\nStatus: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Frida
+ y\nStarting Episode: 2\nNext Airing (ET): Friday\, Apr 10\, 2026 10:00 AM E
+ DT\nGenres: Action\, Adventure\, Comedy\, Fantasy\, Isekai\, Reincarnation\
+ , Shounen\nTags: ⚔️ 🧭 😂 🪄\nPlatform: Crunchyroll\nAniList: https://anili
+ st.co/anime/182205\nDescription: The fourth season of Tensei Shitara Slime 
+ Datta Ken . Demon Lord Rimuru's dream of creating an al...
+URL:https://anilist.co/anime/182205
+CATEGORIES:TV,Crunchyroll,Action,Adventure,Comedy,Fantasy,Isekai,Reincarnat
+ ion,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=FR;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:170019-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260410T133000Z
+DTEND:20260410T140000Z
+SUMMARY:The Angel Next Door Spoils Me Rotten 2 - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: The Angel Next Door Spoils Me Rotten 2\nFormat: TV\nStat
+ us: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Friday\nStartin
+ g Episode: 2\nNext Airing (ET): Friday\, Apr 10\, 2026 9:30 AM EDT\nGenres:
+  Romance\, Slice of Life\, School\nTags: 💘 🍃\nPlatform: Crunchyroll\nAniL
+ ist: https://anilist.co/anime/170019\nDescription: The second season of Oto
+ nari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken . Now a...
+URL:https://anilist.co/anime/170019
+CATEGORIES:TV,Crunchyroll,Romance,Slice of Life,School
+RRULE:FREQ=WEEKLY;BYDAY=FR;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:196935-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T143000Z
+DTEND:20260411T150000Z
+SUMMARY:Akane-banashi - Episode 2 [Netflix]
+DESCRIPTION:Title: Akane-banashi\nFormat: TV\nStatus: Releasing\nFrequency:
+  Weekly\nDub/Sub: Dub/Sub\nWeekly Day: Saturday\nStarting Episode: 2\nNext 
+ Airing (ET): Saturday\, Apr 11\, 2026 10:30 AM EDT\nGenres: Drama\, Perform
+ ing Arts\, Shounen\nTags: 🎭\nPlatform: Netflix\nAniList: https://anilist.c
+ o/anime/196935\nDescription: Rakugo\, a traditional form of storytelling\, 
+ takes years for any apprentice to master and ascend t...
+URL:https://anilist.co/anime/196935
+CATEGORIES:TV,Netflix,Drama,Performing Arts,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:171110-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T083000Z
+DTEND:20260411T090000Z
+SUMMARY:Ascendance of a Bookworm: Adopted Daughter of an Archduke - Episode
+  2 [Crunchyroll]
+DESCRIPTION:Title: Ascendance of a Bookworm: Adopted Daughter of an Archduk
+ e\nFormat: TV\nStatus: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly D
+ ay: Saturday\nStarting Episode: 2\nNext Airing (ET): Saturday\, Apr 11\, 20
+ 26 4:30 AM EDT\nGenres: Drama\, Fantasy\, Slice of Life\, Isekai\, Reincarn
+ ation\nTags: 🎭 🪄 🍃\nPlatform: Crunchyroll\nAniList: https://anilist.co/a
+ nime/171110\nDescription: Anime adaptation of Part 3 of Honzuki no Gekokujo
+ u . Following a disastrous encounter with a nobl...
+URL:https://anilist.co/anime/171110
+CATEGORIES:TV,Crunchyroll,Drama,Fantasy,Slice of Life,Isekai,Reincarnation
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:195600-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T143100Z
+DTEND:20260411T150100Z
+SUMMARY:Daemons of the Shadow Realm - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: Daemons of the Shadow Realm\nFormat: TV\nStatus: Releasi
+ ng\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\nStarting Episode
+ : 2\nNext Airing (ET): Saturday\, Apr 11\, 2026 10:30 AM EDT\nGenres: Actio
+ n\, Adventure\, Comedy\, Fantasy\, Shounen\nTags: ⚔️ 🧭 😂 🪄\nPlatform: Cr
+ unchyroll\nAniList: https://anilist.co/anime/195600\nDescription: In an iso
+ lated village\, two twins were born\, separated by day and night. It is yea
+ rs later\, and w...
+URL:https://anilist.co/anime/195600
+CATEGORIES:TV,Crunchyroll,Action,Adventure,Comedy,Fantasy,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=23
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:196012-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T144600Z
+DTEND:20260411T151600Z
+SUMMARY:MAO - Episode 2 [Hulu]
+DESCRIPTION:Title: MAO\nFormat: TV\nStatus: Releasing\nFrequency: Weekly\nD
+ ub/Sub: Sub\nWeekly Day: Saturday\nStarting Episode: 2\nNext Airing (ET): S
+ aturday\, Apr 11\, 2026 10:46 AM EDT\nGenres: Drama\, Mystery\, Romance\, S
+ upernatural\, Historical\, Mythology\, Time Travel\, Shounen\nTags: 🎭 🕵️ 
+ 💘 🔮\nPlatform: Hulu\nAniList: https://anilist.co/anime/196012\nDescriptio
+ n: A curse that binds past and present. Mao\, a young mystic who lives in t
+ he Taisho period of early...
+URL:https://anilist.co/anime/196012
+CATEGORIES:TV,Hulu,Drama,Mystery,Romance,Supernatural,Historical,Mythology,
+ Time Travel,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:198411-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T003000Z
+DTEND:20260411T010000Z
+SUMMARY:Nezumi-kun no Chokki (TV) - Episode 2
+DESCRIPTION:Title: Nezumi-kun no Chokki (TV)\nFormat: TV Short\nStatus: Rel
+ easing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Friday\nStarting Episo
+ de: 2\nNext Airing (ET): Friday\, Apr 10\, 2026 8:30 PM EDT\nGenres: Fantas
+ y\, Anthropomorphic\, Kids\nTags: 🪄\nPlatform: Unknown\nAniList: https://a
+ nilist.co/anime/198411\nDescription: (No synopsis yet.)
+URL:https://anilist.co/anime/198411
+CATEGORIES:TV Short,Fantasy,Anthropomorphic,Kids
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:183231-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T002600Z
+DTEND:20260411T005600Z
+SUMMARY:RILAKKUMA - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: RILAKKUMA\nFormat: TV Short\nStatus: Releasing\nFrequenc
+ y: Weekly\nDub/Sub: Sub\nWeekly Day: Friday\nStarting Episode: 2\nNext Airi
+ ng (ET): Friday\, Apr 10\, 2026 8:26 PM EDT\nGenres: Fantasy\, Slice of Lif
+ e\, Anthropomorphic\, Iyashikei\nTags: 🪄 🍃\nPlatform: Crunchyroll\nAniLis
+ t: https://anilist.co/anime/183231\nDescription: Everyday life gets a cozy 
+ twist with the laid-back Rilakkuma. Gentle moments of friendship\, chang...
+URL:https://anilist.co/anime/183231
+CATEGORIES:TV Short,Crunchyroll,Fantasy,Slice of Life,Anthropomorphic,Iyash
+ ikei
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:184492-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T092600Z
+DTEND:20260411T095600Z
+SUMMARY:Welcome to Demon School! Iruma-kun Season 4 - Episode 2 [Crunchyrol
+ l]
+DESCRIPTION:Title: Welcome to Demon School! Iruma-kun Season 4\nFormat: TV\
+ nStatus: Releasing\nFrequency: Weekly\nDub/Sub: Dub/Sub\nWeekly Day: Saturd
+ ay\nStarting Episode: 2\nNext Airing (ET): Saturday\, Apr 11\, 2026 5:26 AM
+  EDT\nGenres: Comedy\, Fantasy\, Supernatural\, School\, Shounen\nTags: 😂 
+ 🪄 🔮\nPlatform: Crunchyroll\nAniList: https://anilist.co/anime/184492\nDes
+ cription: The fourth season of Mairimashita! Iruma-kun. Suzuki Iruma and al
+ l thirteen students of the Misfi...
+URL:https://anilist.co/anime/184492
+CATEGORIES:TV,Crunchyroll,Comedy,Fantasy,Supernatural,School,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=23
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:177634-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T083000Z
+DTEND:20260412T090000Z
+SUMMARY:Ace of the Diamond act II -Second Season- - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: Ace of the Diamond act II -Second Season-\nFormat: TV\nS
+ tatus: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Sunday\nStar
+ ting Episode: 2\nNext Airing (ET): Sunday\, Apr 12\, 2026 4:30 AM EDT\nGenr
+ es: Sports\, School\, Team Sports\, Shounen\nTags: 🏆\nPlatform: Crunchyrol
+ l\nAniList: https://anilist.co/anime/177634\nDescription: The Seido basebal
+ l club heads to the spring invitational for an ultimate\, heated baseball g
+ ame!
+URL:https://anilist.co/anime/177634
+CATEGORIES:TV,Crunchyroll,Sports,School,Team Sports,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:196029-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T163000Z
+DTEND:20260411T170000Z
+SUMMARY:Kusunoki's Garden of Gods - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: Kusunoki's Garden of Gods\nFormat: TV\nStatus: Releasing
+ \nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\nStarting Episode: 
+ 2\nNext Airing (ET): Saturday\, Apr 11\, 2026 12:30 PM EDT\nGenres: Comedy\
+ , Fantasy\, Slice of Life\, Supernatural\, Adult Cast\, Iyashikei\, Mytholo
+ gy\nTags: 😂 🪄 🍃\nPlatform: Crunchyroll\nAniList: https://anilist.co/anim
+ e/196029\nDescription: Deep in the countryside\, Minato Kusunoki is left in
+  charge of a terrifying house overflowing with...
+URL:https://anilist.co/anime/196029
+CATEGORIES:TV,Crunchyroll,Comedy,Fantasy,Slice of Life,Supernatural,Adult C
+ ast,Iyashikei,Mythology
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:178749-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T133000Z
+DTEND:20260412T140000Z
+SUMMARY:Mahou no Shimai LuluttoLilly - Episode 2
+DESCRIPTION:Title: Mahou no Shimai LuluttoLilly\nFormat: TV\nStatus: Releas
+ ing\nFrequency: Weekly\nDub/Sub: Dub/Sub\nWeekly Day: Sunday\nStarting Epis
+ ode: 2\nNext Airing (ET): Sunday\, Apr 12\, 2026 9:30 AM EDT\nGenres: Mahou
+  Shoujo\nTags: ✨\nPlatform: Unknown\nAniList: https://anilist.co/anime/1787
+ 49\nDescription: Fuu and Rui are two sisters who used to be close\, but hav
+ e been a bit distant from each other rec...
+URL:https://anilist.co/anime/178749
+CATEGORIES:TV,Mahou Shoujo
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:190704-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T160000Z
+DTEND:20260411T163000Z
+SUMMARY:Mistress Kanan is Devilishly Easy - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: Mistress Kanan is Devilishly Easy\nFormat: TV\nStatus: R
+ eleasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\nStarting E
+ pisode: 2\nNext Airing (ET): Saturday\, Apr 11\, 2026 12:00 PM EDT\nGenres:
+  Comedy\, Ecchi\, Fantasy\, Romance\, Supernatural\, School\, Shounen\nTags
+ : 😂 😏 🪄 💘\nPlatform: Crunchyroll\nAniList: https://anilist.co/anime/190
+ 704\nDescription: Kanan is a demon who descends upon the human world with o
+ ne goal: to feast on the sweetest delica...
+URL:https://anilist.co/anime/190704
+CATEGORIES:TV,Crunchyroll,Comedy,Ecchi,Fantasy,Romance,Supernatural,School,
+ Shounen
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:202102-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T153000Z
+DTEND:20260411T160000Z
+SUMMARY:NEEDY GIRL OVERDOSE - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: NEEDY GIRL OVERDOSE\nFormat: TV\nStatus: Releasing\nFreq
+ uency: Weekly\nDub/Sub: Dub/Sub\nWeekly Day: Saturday\nStarting Episode: 2\
+ nNext Airing (ET): Saturday\, Apr 11\, 2026 11:30 AM EDT\nGenres: Adventure
+ \, Drama\, Psychological\, Slice of Life\, Otaku Culture\nTags: 🧭 🎭 🧠 🍃
+ \nPlatform: Crunchyroll\nAniList: https://anilist.co/anime/202102\nDescript
+ ion: OMGkawaiiAngel\, affectionately known as "KAngel"\, is the top streame
+ r girl with 10 million subscr...
+URL:https://anilist.co/anime/202102
+CATEGORIES:TV,Crunchyroll,Adventure,Drama,Psychological,Slice of Life,Otaku
+  Culture
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=12
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:206914-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T120000Z
+DTEND:20260412T123000Z
+SUMMARY:NIPPON SANGOKU: The Three Nations of the Crimson Sun - Episode 2 [A
+ mazon Prime Video]
+DESCRIPTION:Title: NIPPON SANGOKU: The Three Nations of the Crimson Sun\nFo
+ rmat: ONA\nStatus: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: 
+ Sunday\nStarting Episode: 2\nNext Airing (ET): Sunday\, Apr 12\, 2026 8:00 
+ AM EDT\nGenres: Action\, Drama\, Sci-Fi\, Military\nTags: ⚔️ 🎭 🚀\nPlatfor
+ m: Amazon Prime Video\nAniList: https://anilist.co/anime/206914\nDescriptio
+ n: In the near future\, Japan has completely collapsed due to a mix of nucl
+ ear warfare\, natural disas...
+URL:https://anilist.co/anime/206914
+CATEGORIES:ONA,Amazon Prime Video,Action,Drama,Sci-Fi,Military
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:206523-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T003000Z
+DTEND:20260412T010000Z
+SUMMARY:Onegai AiPri - Episode 2
+DESCRIPTION:Title: Onegai AiPri\nFormat: TV\nStatus: Releasing\nFrequency: 
+ Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\nStarting Episode: 2\nNext Airin
+ g (ET): Saturday\, Apr 11\, 2026 8:30 PM EDT\nGenres: Music\, Idols (Female
+ )\, Idols (Female)Music\nTags: 🎵\nPlatform: Unknown\nAniList: https://anil
+ ist.co/anime/206523\nDescription: The new anime's story centers on Konomi I
+ nori\, a first year middle school student who just moved...
+URL:https://anilist.co/anime/206523
+CATEGORIES:TV,Music,Idols (Female),Idols (Female)Music
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:204319-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T160500Z
+DTEND:20260412T163500Z
+SUMMARY:Do You Like Big Girls? - Episode 2
+DESCRIPTION:Title: Do You Like Big Girls?\nFormat: TV Short\nStatus: Releas
+ ing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Sunday\nStarting Episode:
+  2\nNext Airing (ET): Sunday\, Apr 12\, 2026 12:05 PM EDT\nGenres: Ecchi\, 
+ Romance\, Sports\, Hentai\, Harem\, Team Sports\, Seinen\nTags: 😏 💘 🏆\nP
+ latform: Unknown\nAniList: https://anilist.co/anime/204319\nDescription: So
+ uta Tachibana jumps from one part-time job to the next\, just coasting thro
+ ugh life. He's unrema...
+URL:https://anilist.co/anime/204319
+CATEGORIES:TV Short,Ecchi,Romance,Sports,Hentai,Harem,Team Sports,Seinen
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:197824-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260413T133000Z
+DTEND:20260413T140000Z
+SUMMARY:Farming Life in Another World 2 - Episode 2 [HIDIVE]
+DESCRIPTION:Title: Farming Life in Another World 2\nFormat: TV\nStatus: Rel
+ easing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Monday\nStarting Episo
+ de: 2\nNext Airing (ET): Monday\, Apr 13\, 2026 9:30 AM EDT\nGenres: Fantas
+ y\, Slice of Life\, Isekai\nPlatform: HIDIVE\nAniList: https://anilist.co/a
+ nime/197824\nDescription: The second season of Isekai Nonbiri Nouka .
+URL:https://anilist.co/anime/197824
+CATEGORIES:TV,HIDIVE,Fantasy,Slice of Life,Isekai
+RRULE:FREQ=WEEKLY;BYDAY=MO;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:201090-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T153000Z
+DTEND:20260412T160000Z
+SUMMARY:GHOST CONCERT : missing Songs - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: GHOST CONCERT : missing Songs\nFormat: TV\nStatus: Relea
+ sing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Sunday\nStarting Episode
+ : 2\nNext Airing (ET): Sunday\, Apr 12\, 2026 11:30 AM EDT\nGenres: Action\
+ , Music\, Supernatural\, Sci-Fi\nTags: ⚔️ 🎵 🔮\nPlatform: Crunchyroll\nAni
+ List: https://anilist.co/anime/201090\nDescription: In the year 2045\, sing
+ ing has been forbidden. Music is no longer created or performed by humans\;
+ ...
+URL:https://anilist.co/anime/201090
+CATEGORIES:TV,Crunchyroll,Action,Music,Supernatural,Sci-Fi
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:206166-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T161000Z
+DTEND:20260412T164000Z
+SUMMARY:Ingoku Danchi:Deviant's Apartment Complex - Episode 2
+DESCRIPTION:Title: Ingoku Danchi:Deviant's Apartment Complex\nFormat: TV Sh
+ ort\nStatus: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Sunday
+ \nStarting Episode: 2\nNext Airing (ET): Sunday\, Apr 12\, 2026 12:10 PM ED
+ T\nGenres: Ecchi\, Comedy\, Supernatural\, Erotica\nTags: 😏\nPlatform: Unk
+ nown\nAniList: https://anilist.co/anime/206166\nDescription: Yoshida is a t
+ iny\, frail high school graduate who became an unwilling manager of an apar
+ tment com...
+URL:https://anilist.co/anime/206166
+CATEGORIES:TV Short,Ecchi,Comedy,Supernatural,Erotica
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:202523-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T160000Z
+DTEND:20260412T163000Z
+SUMMARY:Marika's Love Meter Malfunction - Episode 2
+DESCRIPTION:Title: Marika's Love Meter Malfunction\nFormat: TV Short\nStatu
+ s: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Sunday\nStarting
+  Episode: 2\nNext Airing (ET): Sunday\, Apr 12\, 2026 12:00 PM EDT\nGenres:
+  Comedy\, Drama\, Romance\, Supernatural\, Ecchi\nTags: 😂 🎭 💘 🔮\nPlatfo
+ rm: Unknown\nAniList: https://anilist.co/anime/202523\nDescription: Confess
+ ing to my childhood friend Marika was impossible for someone as unpopular a
+ s me. So\, I did...
+URL:https://anilist.co/anime/202523
+CATEGORIES:TV Short,Comedy,Drama,Romance,Supernatural,Ecchi
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:189987-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260413T142400Z
+DTEND:20260413T145400Z
+SUMMARY:The Klutzy Class Monitor and the Girl with the Short Skirt - Episod
+ e 2 [Crunchyroll]
+DESCRIPTION:Title: The Klutzy Class Monitor and the Girl with the Short Ski
+ rt\nFormat: TV\nStatus: Releasing\nFrequency: Weekly\nDub/Sub: Sub\nWeekly 
+ Day: Monday\nStarting Episode: 2\nNext Airing (ET): Monday\, Apr 13\, 2026 
+ 10:24 AM EDT\nGenres: Comedy\, Romance\, Slice of Life\, School\, Shounen\n
+ Tags: 😂 💘 🍃\nPlatform: Crunchyroll\nAniList: https://anilist.co/anime/18
+ 9987\nDescription: Sakuradaimon takes his role on the school's Public Moral
+ s Committee very seriously. Every day\, he...
+URL:https://anilist.co/anime/189987
+CATEGORIES:TV,Crunchyroll,Comedy,Romance,Slice of Life,School,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=MO;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:147105-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260413T140000Z
+DTEND:20260413T143000Z
+SUMMARY:Witch Hat Atelier - Episode 3 [Crunchyroll]
+DESCRIPTION:Title: Witch Hat Atelier\nFormat: ONA\nStatus: Releasing\nFrequ
+ ency: Weekly\nDub/Sub: Sub\nWeekly Day: Monday\nStarting Episode: 3\nNext A
+ iring (ET): Monday\, Apr 13\, 2026 10:00 AM EDT\nGenres: Adventure\, Drama\
+ , Fantasy\, Seinen\nTags: 🧭 🎭 🪄\nPlatform: Crunchyroll\nAniList: https:/
+ /anilist.co/anime/147105\nDescription: Coco\, a humble dressmaker's daughte
+ r\, has always been fascinated by magic and the witches who cas...
+URL:https://anilist.co/anime/147105
+CATEGORIES:ONA,Crunchyroll,Adventure,Drama,Fantasy,Seinen
+RRULE:FREQ=WEEKLY;BYDAY=MO;COUNT=11
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:186744-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260407T143000Z
+DTEND:20260407T150000Z
+SUMMARY:Even a Replica Can Fall in Love - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: Even a Replica Can Fall in Love\nFormat: TV\nStatus: Not
+  Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Tuesday\nStarti
+ ng Episode: 1\nNext Airing (ET): Tuesday\, Apr 7\, 2026 10:30 AM EDT\nGenre
+ s: Drama\, Romance\, Supernatural\, School\nTags: 🎭 💘 🔮\nPlatform: Crunc
+ hyroll\nAniList: https://anilist.co/anime/186744\nDescription: On days when
+  Sunao is sick\, or not feeling like going to school\, she is called to tak
+ e her place....
+URL:https://anilist.co/anime/186744
+CATEGORIES:TV,Crunchyroll,Drama,Romance,Supernatural,School
+RRULE:FREQ=WEEKLY;BYDAY=TU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:207675-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260407T125500Z
+DTEND:20260407T132500Z
+SUMMARY:Hyakki Yakou Shou - Episode 1
+DESCRIPTION:Title: Hyakki Yakou Shou\nFormat: TV Short\nStatus: Not Yet Rel
+ eased\nFrequency: Weekly\nWeekly Day: Tuesday\nStarting Episode: 1\nNext Ai
+ ring (ET): Tuesday\, Apr 7\, 2026 8:55 AM EDT\nGenres: Horror\, Mystery\, S
+ upernatural\, Romance\, Historical\, Shoujo\nTags: 👻 🕵️ 🔮\nPlatform: Unk
+ nown\nAniList: https://anilist.co/anime/207675\nDescription: Ritsu inherite
+ d his sixth sense from his grandfather\, along with a demon guardian named 
+ Blue Stor...
+URL:https://anilist.co/anime/207675
+CATEGORIES:TV Short,Horror,Mystery,Supernatural,Romance,Historical,Shoujo
+RRULE:FREQ=WEEKLY;BYDAY=TU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:169580-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260407T143100Z
+DTEND:20260407T150100Z
+SUMMARY:I Made Friends with the Second Prettiest Girl in My Class - Episode
+  1 [Crunchyroll]
+DESCRIPTION:Title: I Made Friends with the Second Prettiest Girl in My Clas
+ s\nFormat: TV\nStatus: Not Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nW
+ eekly Day: Tuesday\nStarting Episode: 1\nNext Airing (ET): Tuesday\, Apr 7\
+ , 2026 10:30 AM EDT\nGenres: Comedy\, Romance\, School\nTags: 😂 💘\nPlatfo
+ rm: Crunchyroll\nAniList: https://anilist.co/anime/169580\nDescription: I\,
+  Maehara Maki\, struggled to connect with anyone during my high school year
+ s\, finding it hard to...
+URL:https://anilist.co/anime/169580
+CATEGORIES:TV,Crunchyroll,Comedy,Romance,School
+RRULE:FREQ=WEEKLY;BYDAY=TU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:197754-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260413T150000Z
+DTEND:20260413T153000Z
+SUMMARY:LIAR GAME - Episode 2 [Crunchyroll]
+DESCRIPTION:Title: LIAR GAME\nFormat: TV\nStatus: Releasing\nFrequency: Wee
+ kly\nDub/Sub: Sub\nWeekly Day: Monday\nStarting Episode: 2\nNext Airing (ET
+ ): Monday\, Apr 13\, 2026 11:00 AM EDT\nGenres: Drama\, Psychological\, Sus
+ pense\, High Stakes Game\, Strategy Game\, Seinen\nTags: 🎭 🧠\nPlatform: C
+ runchyroll\nAniList: https://anilist.co/anime/197754\nDescription: College 
+ student Nao Kanzaki has always adhered to her name's meaning: "foolishly ho
+ nest." However...
+URL:https://anilist.co/anime/197754
+CATEGORIES:TV,Crunchyroll,Drama,Psychological,Suspense,High Stakes Game,Str
+ ategy Game,Seinen
+RRULE:FREQ=WEEKLY;BYDAY=MO;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:199547-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260407T140000Z
+DTEND:20260407T143000Z
+SUMMARY:MARRIAGETOXIN - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: MARRIAGETOXIN\nFormat: TV\nStatus: Not Yet Released\nFre
+ quency: Weekly\nDub/Sub: Dub/Sub\nWeekly Day: Tuesday\nStarting Episode: 1\
+ nNext Airing (ET): Tuesday\, Apr 7\, 2026 10:00 AM EDT\nGenres: Action\, Co
+ medy\, Drama\, Romance\, Adult Cast\, Shounen\nTags: ⚔️ 😂 🎭 💘\nPlatform:
+  Crunchyroll\nAniList: https://anilist.co/anime/199547\nDescription: For ce
+ nturies\, the Poison Masters have perfected the art of assassination. Among
+  them\, the Gero f...
+URL:https://anilist.co/anime/199547
+CATEGORIES:TV,Crunchyroll,Action,Comedy,Drama,Romance,Adult Cast,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=TU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:195268-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260407T130000Z
+DTEND:20260407T133000Z
+SUMMARY:The Most Heretical Last Boss Queen: From Villainess to Savior Seaso
+ n 2 - Episode 1 [HIDIVE]
+DESCRIPTION:Title: The Most Heretical Last Boss Queen: From Villainess to S
+ avior Season 2\nFormat: TV\nStatus: Not Yet Released\nFrequency: Weekly\nDu
+ b/Sub: Sub\nWeekly Day: Tuesday\nStarting Episode: 1\nNext Airing (ET): Tue
+ sday\, Apr 7\, 2026 9:00 AM EDT\nGenres: Comedy\, Fantasy\, Romance\, Iseka
+ i\, Villainess\, Josei\nTags: 😂 🪄 💘\nPlatform: HIDIVE\nAniList: https://
+ anilist.co/anime/195268\nDescription: The second season of Higeki no Genkyo
+ u to Naru Saikyou Gedou Last Boss Joou wa Tami no Tame ni Ts...
+URL:https://anilist.co/anime/195268
+CATEGORIES:TV,HIDIVE,Comedy,Fantasy,Romance,Isekai,Villainess,Josei
+RRULE:FREQ=WEEKLY;BYDAY=TU;COUNT=12
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:158036-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260407T150000Z
+DTEND:20260407T153000Z
+SUMMARY:Eren the Southpaw - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: Eren the Southpaw\nFormat: TV\nStatus: Not Yet Released\
+ nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Tuesday\nStarting Episode: 1\
+ nNext Airing (ET): Tuesday\, Apr 7\, 2026 11:00 AM EDT\nGenres: Drama\, Adu
+ lt Cast\, Visual Arts\, Shounen\nTags: 🎭\nPlatform: Crunchyroll\nAniList: 
+ https://anilist.co/anime/158036\nDescription: The story follows Koichi Asak
+ ura\, a designer for an ad agency who works hard but receives no reco...
+URL:https://anilist.co/anime/158036
+CATEGORIES:TV,Crunchyroll,Drama,Adult Cast,Visual Arts,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=TU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:199588-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260408T144500Z
+DTEND:20260408T151500Z
+SUMMARY:Gals Can't Be Kind to Otaku!? - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: Gals Can't Be Kind to Otaku!?\nFormat: TV\nStatus: Not Y
+ et Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Wednesday\nStarti
+ ng Episode: 1\nNext Airing (ET): Wednesday\, Apr 8\, 2026 10:45 AM EDT\nGen
+ res: Comedy\, Romance\, Otaku Culture\, School\, Seinen\nTags: 😂 💘\nPlatf
+ orm: Crunchyroll\nAniList: https://anilist.co/anime/199588\nDescription: Me
+ et Takuya Seo\, an otaku who sits behind the popular gals in class\, Ijichi
+  and Amane. Since they...
+URL:https://anilist.co/anime/199588
+CATEGORIES:TV,Crunchyroll,Comedy,Romance,Otaku Culture,School,Seinen
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:206951-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260407T165900Z
+DTEND:20260407T172900Z
+SUMMARY:My Ribdiculous Reincarnation - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: My Ribdiculous Reincarnation\nFormat: TV\nStatus: Not Ye
+ t Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Tuesday\nStarting 
+ Episode: 1\nNext Airing (ET): Tuesday\, Apr 7\, 2026 12:59 PM EDT\nGenres: 
+ Comedy\, Fantasy\, Isekai\, Reincarnation\nTags: 😂 🪄\nPlatform: Crunchyro
+ ll\nAniList: https://anilist.co/anime/206951\nDescription: The protagonist 
+ of the tale\, simply referred to as "I\," experiences an endless cycle of r
+ eincarna...
+URL:https://anilist.co/anime/206951
+CATEGORIES:TV,Crunchyroll,Comedy,Fantasy,Isekai,Reincarnation
+RRULE:FREQ=WEEKLY;BYDAY=TU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:202985-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260407T162900Z
+DTEND:20260407T165900Z
+SUMMARY:Pardon the Intrusion\, I'm Home! - Episode 1
+DESCRIPTION:Title: Pardon the Intrusion\, I'm Home!\nFormat: TV\nStatus: No
+ t Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Tuesday\nStart
+ ing Episode: 1\nNext Airing (ET): Tuesday\, Apr 7\, 2026 12:29 PM EDT\nGenr
+ es: Comedy\, Romance\, Adult Cast\, Otaku Culture\, Shoujo\nTags: 😂 💘\nPl
+ atform: Unknown\nAniList: https://anilist.co/anime/202985\nDescription: So 
+ is this what it means to have roommates now?! Office worker Rinko\, 24\, li
+ ves alone and is secr...
+URL:https://anilist.co/anime/202985
+CATEGORIES:TV,Comedy,Romance,Adult Cast,Otaku Culture,Shoujo
+RRULE:FREQ=WEEKLY;BYDAY=TU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:189046-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260408T130100Z
+DTEND:20260408T133100Z
+SUMMARY:Re:ZERO -Starting Life in Another World- Season 4 - Episode 1 [Crun
+ chyroll]
+DESCRIPTION:Title: Re:ZERO -Starting Life in Another World- Season 4\nForma
+ t: TV\nStatus: Not Yet Released\nFrequency: Weekly\nDub/Sub: Dub/Sub\nWeekl
+ y Day: Wednesday\nStarting Episode: 1\nNext Airing (ET): Wednesday\, Apr 8\
+ , 2026 9:00 AM EDT\nGenres: Action\, Adventure\, Drama\, Fantasy\, Psycholo
+ gical\, Romance\, Suspense\, Isekai\, Time Travel\nTags: ⚔️ 🧭 🎭 🪄 🧠 💘\
+ nPlatform: Crunchyroll\nAniList: https://anilist.co/anime/189046\nDescripti
+ on: In the deadly battle at the Watergate City of Priestella\, Subaru and h
+ is allies barely emerged vi...
+URL:https://anilist.co/anime/189046
+CATEGORIES:TV,Crunchyroll,Action,Adventure,Drama,Fantasy,Psychological,Roma
+ nce,Suspense,Isekai,Time Travel
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=19
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:199029-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260408T130200Z
+DTEND:20260408T133200Z
+SUMMARY:Rent-a-Girlfriend Season 5 - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: Rent-a-Girlfriend Season 5\nFormat: ONA\nStatus: Not Yet
+  Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Wednesday\nStarting
+  Episode: 1\nNext Airing (ET): Wednesday\, Apr 8\, 2026 9:00 AM EDT\nGenres
+ : Comedy\, Romance\, Adult Cast\, Harem\, Shounen\nTags: 😂 💘\nPlatform: C
+ runchyroll\nAniList: https://anilist.co/anime/199029\nDescription: The fift
+ h season of Kanojo\, Okarishimasu .
+URL:https://anilist.co/anime/199029
+CATEGORIES:ONA,Crunchyroll,Comedy,Romance,Adult Cast,Harem,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:177508-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T143000Z
+DTEND:20260409T150000Z
+SUMMARY:Kujima: Why Sing\, When You Can Warble? - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: Kujima: Why Sing\, When You Can Warble?\nFormat: TV\nSta
+ tus: Not Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursda
+ y\nStarting Episode: 1\nNext Airing (ET): Thursday\, Apr 9\, 2026 10:30 AM 
+ EDT\nGenres: Comedy\, Fantasy\, Slice of Life\, Supernatural\, Shounen\nTag
+ s: 😂 🪄 🍃\nPlatform: Crunchyroll\nAniList: https://anilist.co/anime/17750
+ 8\nDescription: In the fall of his first year of junior high school\, Arata
+  Kouda encountered a strange thing----....
+URL:https://anilist.co/anime/177508
+CATEGORIES:TV,Crunchyroll,Comedy,Fantasy,Slice of Life,Supernatural,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=12
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:182483-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T123000Z
+DTEND:20260409T130000Z
+SUMMARY:The Warrior Princess and the Barbaric King - Episode 1 [Crunchyroll
+ ]
+DESCRIPTION:Title: The Warrior Princess and the Barbaric King\nFormat: TV\n
+ Status: Not Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thur
+ sday\nStarting Episode: 1\nNext Airing (ET): Thursday\, Apr 9\, 2026 8:30 A
+ M EDT\nGenres: Comedy\, Fantasy\, Romance\, Shounen\nTags: 😂 🪄 💘\nPlatfo
+ rm: Crunchyroll\nAniList: https://anilist.co/anime/182483\nDescription: Ser
+ afina de Lavillant\, the strongest female knight in the West\, was sent to 
+ subjugate the barbari...
+URL:https://anilist.co/anime/182483
+CATEGORIES:TV,Crunchyroll,Comedy,Fantasy,Romance,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:177501-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T164500Z
+DTEND:20260409T171500Z
+SUMMARY:A Hundred Scenes of AWAJIMA - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: A Hundred Scenes of AWAJIMA\nFormat: TV\nStatus: Not Yet
+  Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStarting 
+ Episode: 1\nNext Airing (ET): Thursday\, Apr 9\, 2026 12:45 PM EDT\nGenres:
+  Drama\, Music\, Romance\, School\nTags: 🎭 🎵 💘\nPlatform: Crunchyroll\nA
+ niList: https://anilist.co/anime/177501\nDescription: This omnibus adolesce
+ nt drama is about a group of young girls who all attend a "girls-only music
+ a...
+URL:https://anilist.co/anime/177501
+CATEGORIES:TV,Crunchyroll,Drama,Music,Romance,School
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=12
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:209312-single@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T150000Z
+DTEND:20260409T153000Z
+SUMMARY:Girls und Panzer: Ribbon no Musha Pilot-ban - Episode 1
+DESCRIPTION:Title: Girls und Panzer: Ribbon no Musha Pilot-ban\nFormat: Spe
+ cial\nStatus: Not Yet Released\nFrequency: Weekly\nWeekly Day: Thursday\nSt
+ arting Episode: 1\nNext Airing (ET): Thursday\, Apr 9\, 2026 11:00 AM EDT\n
+ Genres: Action\, Comedy\nTags: ⚔️ 😂\nPlatform: Unknown\nAniList: https://a
+ nilist.co/anime/209312\nDescription: Short pilot promotional video for Girl
+ s und Panzer: Ribbon no Musha shown alongside Girls und Pan...
+URL:https://anilist.co/anime/209312
+CATEGORIES:Special,Action,Comedy
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:206004-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T150100Z
+DTEND:20260409T153100Z
+SUMMARY:Love wa Gal kara Hajimaru Unmei - Episode 1
+DESCRIPTION:Title: Love wa Gal kara Hajimaru Unmei\nFormat: OVA\nStatus: No
+ t Yet Released\nFrequency: Weekly\nWeekly Day: Thursday\nStarting Episode: 
+ 1\nNext Airing (ET): Thursday\, Apr 9\, 2026 11:00 AM EDT\nGenres: Hentai\n
+ Platform: Unknown\nAniList: https://anilist.co/anime/206004\nDescription: E
+ pisode 1 - Episode 2 part 1 - Ayase Gal wa Boku ni Muchuu: Okaa-san mo Maze
+  nasai yo Ayase Miki\,...
+URL:https://anilist.co/anime/206004
+CATEGORIES:OVA,Hentai
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=2
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:198369-single@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260409T150200Z
+DTEND:20260409T153200Z
+SUMMARY:Meitantei Conan: Highway no Datenshi - Episode 1 [YouTube]
+DESCRIPTION:Title: Meitantei Conan: Highway no Datenshi\nFormat: Movie\nSta
+ tus: Not Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursda
+ y\nStarting Episode: 1\nNext Airing (ET): Thursday\, Apr 9\, 2026 11:00 AM 
+ EDT\nGenres: Mystery\nTags: 🕵️\nPlatform: YouTube\nAniList: https://anilis
+ t.co/anime/198369\nDescription: The 29th Detective Conan movie.
+URL:https://anilist.co/anime/198369
+CATEGORIES:Movie,YouTube,Mystery
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:202508-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260410T143100Z
+DTEND:20260410T150100Z
+SUMMARY:The Drops of God - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: The Drops of God\nFormat: TV\nStatus: Not Yet Released\n
+ Frequency: Weekly\nDub/Sub: Sub\nWeekly Day: Friday\nStarting Episode: 1\nN
+ ext Airing (ET): Friday\, Apr 10\, 2026 10:30 AM EDT\nGenres: Drama\, Myste
+ ry\, Slice of Life\, Gourmet\, Adult Cast\, Seinen\nTags: 🎭 🕵️ 🍃\nPlatfo
+ rm: Crunchyroll\nAniList: https://anilist.co/anime/202508\nDescription: Shi
+ zuku Kanzaki is the only son of world-renowned wine critic Yutaka Kanzaki. 
+ From a young age\, S...
+URL:https://anilist.co/anime/202508
+CATEGORIES:TV,Crunchyroll,Drama,Mystery,Slice of Life,Gourmet,Adult Cast,Se
+ inen
+RRULE:FREQ=WEEKLY;BYDAY=FR;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:187869-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260410T150000Z
+DTEND:20260410T153000Z
+SUMMARY:Botan Kamiina Fully Blossoms When Drunk - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: Botan Kamiina Fully Blossoms When Drunk\nFormat: TV\nSta
+ tus: Not Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Friday\
+ nStarting Episode: 1\nNext Airing (ET): Friday\, Apr 10\, 2026 11:00 AM EDT
+ \nGenres: Comedy\, Romance\, Slice of Life\, Girls Love\, Gourmet\, Adult C
+ ast\nTags: 😂 💘 🍃\nPlatform: Crunchyroll\nAniList: https://anilist.co/ani
+ me/187869\nDescription: This is a story about a 20-year-old first-year coll
+ ege student\, Botan Kamiina\, and her life in a...
+URL:https://anilist.co/anime/187869
+CATEGORIES:TV,Crunchyroll,Comedy,Romance,Slice of Life,Girls Love,Gourmet,A
+ dult Cast
+RRULE:FREQ=WEEKLY;BYDAY=FR;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:169228-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260410T160000Z
+DTEND:20260410T163000Z
+SUMMARY:FIST OF THE NORTH STAR: HOKUTO NO KEN - Episode 1
+DESCRIPTION:Title: FIST OF THE NORTH STAR: HOKUTO NO KEN\nFormat: TV\nStatu
+ s: Not Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Friday\nS
+ tarting Episode: 1\nNext Airing (ET): Friday\, Apr 10\, 2026 12:00 PM EDT\n
+ Genres: Action\, Drama\, Sci-Fi\, Martial Arts\, Shounen\nTags: ⚔️ 🎭 🚀\nP
+ latform: Unknown\nAniList: https://anilist.co/anime/169228\nDescription: In
+  the year 199X\, the world is engulfed in a nuclear inferno! The seas have 
+ vanished. The earth l...
+URL:https://anilist.co/anime/169228
+CATEGORIES:TV,Action,Drama,Sci-Fi,Martial Arts,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=FR;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:198113-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T140000Z
+DTEND:20260411T143000Z
+SUMMARY:Kill Blue - Episode 1
+DESCRIPTION:Title: Kill Blue\nFormat: TV\nStatus: Not Yet Released\nFrequen
+ cy: Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\nStarting Episode: 1\nNext A
+ iring (ET): Saturday\, Apr 11\, 2026 10:00 AM EDT\nGenres: Action\, Comedy\
+ , School\, Shounen\nTags: ⚔️ 😂\nPlatform: Unknown\nAniList: https://anilis
+ t.co/anime/198113\nDescription: Juuzou Oogami is a legendary hitman who has
+  never failed an assignment\, no matter how impossible....
+URL:https://anilist.co/anime/198113
+CATEGORIES:TV,Action,Comedy,School,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:185211-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T123000Z
+DTEND:20260411T130000Z
+SUMMARY:Yowayowa Sensei - Episode 1 [HIDIVE]
+DESCRIPTION:Title: Yowayowa Sensei\nFormat: TV\nStatus: Not Yet Released\nF
+ requency: Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\nStarting Episode: 1\n
+ Next Airing (ET): Saturday\, Apr 11\, 2026 8:30 AM EDT\nGenres: Comedy\, Ec
+ chi\, Romance\, Love Status Quo\, School\, Shounen\nTags: 😂 😏 💘\nPlatfor
+ m: HIDIVE\nAniList: https://anilist.co/anime/185211\nDescription: When the 
+ new term starts\, second-year student Abikura discovers that his homeroom t
+ eacher is none...
+URL:https://anilist.co/anime/185211
+CATEGORIES:TV,HIDIVE,Comedy,Ecchi,Romance,Love Status Quo,School,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=12
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:195734-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T170000Z
+DTEND:20260411T173000Z
+SUMMARY:Ichijyoma Mankitsu Gurashi! - Episode 1
+DESCRIPTION:Title: Ichijyoma Mankitsu Gurashi!\nFormat: TV\nStatus: Not Yet
+  Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\nStarting 
+ Episode: 1\nNext Airing (ET): Saturday\, Apr 11\, 2026 1:00 PM EDT\nGenres:
+  Comedy\, Ecchi\, Slice of Life\nTags: 😂 😏 🍃\nPlatform: Unknown\nAniList
+ : https://anilist.co/anime/195734\nDescription: Meiko\, a country girl\, en
+ rolls in a prestigious all-girls school under the condition that she joi...
+URL:https://anilist.co/anime/195734
+CATEGORIES:TV,Comedy,Ecchi,Slice of Life
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:206950-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T220000Z
+DTEND:20260411T223000Z
+SUMMARY:Kumarba Season 3 - Episode 1
+DESCRIPTION:Title: Kumarba Season 3\nFormat: TV Short\nStatus: Not Yet Rele
+ ased\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\nStarting Episo
+ de: 1\nNext Airing (ET): Saturday\, Apr 11\, 2026 6:00 PM EDT\nGenres: Acti
+ on\, Comedy\, Kids\nTags: ⚔️ 😂\nPlatform: Unknown\nAniList: https://anilis
+ t.co/anime/206950\nDescription: Third season of Kumarba .
+URL:https://anilist.co/anime/206950
+CATEGORIES:TV Short,Action,Comedy,Kids
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:204269-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T220100Z
+DTEND:20260411T223100Z
+SUMMARY:Odekake Kozame Season 2 - Episode 1 [YouTube]
+DESCRIPTION:Title: Odekake Kozame Season 2\nFormat: TV Short\nStatus: Not Y
+ et Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\nStartin
+ g Episode: 1\nNext Airing (ET): Saturday\, Apr 11\, 2026 6:00 PM EDT\nGenre
+ s: Slice of Life\, Anthropomorphic\nTags: 🍃\nPlatform: YouTube\nAniList: h
+ ttps://anilist.co/anime/204269\nDescription: Second season of Odekake Kozam
+ e .
+URL:https://anilist.co/anime/204269
+CATEGORIES:TV Short,YouTube,Slice of Life,Anthropomorphic
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:202386-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260411T220200Z
+DTEND:20260411T223200Z
+SUMMARY:Shou 3 Ashibe QQ Goma-chan - Episode 1
+DESCRIPTION:Title: Shou 3 Ashibe QQ Goma-chan\nFormat: TV Short\nStatus: No
+ t Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Saturday\nStar
+ ting Episode: 1\nNext Airing (ET): Saturday\, Apr 11\, 2026 6:00 PM EDT\nGe
+ nres: Comedy\, Slice of Life\, Pets\, Seinen\nTags: 😂 🍃\nPlatform: Unknow
+ n\nAniList: https://anilist.co/anime/202386\nDescription: (No synopsis yet.
+ )
+URL:https://anilist.co/anime/202386
+CATEGORIES:TV Short,Comedy,Slice of Life,Pets,Seinen
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:196974-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T143000Z
+DTEND:20260412T150000Z
+SUMMARY:The Classroom of the Black Cat and a Witch - Episode 1
+DESCRIPTION:Title: The Classroom of the Black Cat and a Witch\nFormat: TV\n
+ Status: Not Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Sund
+ ay\nStarting Episode: 1\nNext Airing (ET): Sunday\, Apr 12\, 2026 10:30 AM 
+ EDT\nGenres: Fantasy\, Comedy\, School\nTags: 🪄\nPlatform: Unknown\nAniLis
+ t: https://anilist.co/anime/196974\nDescription: The Royal Diana Academy is
+  a prestigious school that accepts individuals with adept magical abili...
+URL:https://anilist.co/anime/196974
+CATEGORIES:TV,Fantasy,Comedy,School
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:182300-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T073000Z
+DTEND:20260412T080000Z
+SUMMARY:Wistoria: Wand and Sword Season 2 - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: Wistoria: Wand and Sword Season 2\nFormat: TV\nStatus: N
+ ot Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Sunday\nStart
+ ing Episode: 1\nNext Airing (ET): Sunday\, Apr 12\, 2026 3:30 AM EDT\nGenre
+ s: Action\, Adventure\, Drama\, Fantasy\, School\, Shounen\nTags: ⚔️ 🧭 🎭 
+ 🪄\nPlatform: Crunchyroll\nAniList: https://anilist.co/anime/182300\nDescri
+ ption: The second season of Tsue to Tsurugi no Wistoria .
+URL:https://anilist.co/anime/182300
+CATEGORIES:TV,Crunchyroll,Action,Adventure,Drama,Fantasy,School,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:182578-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260412T080000Z
+DTEND:20260412T083000Z
+SUMMARY:Mission: Yozakura Family Season 2 - Episode 1
+DESCRIPTION:Title: Mission: Yozakura Family Season 2\nFormat: TV\nStatus: N
+ ot Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Sunday\nStart
+ ing Episode: 1\nNext Airing (ET): Sunday\, Apr 12\, 2026 4:00 AM EDT\nGenre
+ s: Action\, Comedy\, Romance\, Shounen\nTags: ⚔️ 😂 💘\nPlatform: Unknown\n
+ AniList: https://anilist.co/anime/182578\nDescription: The second season of
+  Yozakura-san Chi no Daisakusen .
+URL:https://anilist.co/anime/182578
+CATEGORIES:TV,Action,Comedy,Romance,Shounen
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:194393-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260414T140000Z
+DTEND:20260414T143000Z
+SUMMARY:I Want to End this Love Game - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: I Want to End this Love Game\nFormat: TV\nStatus: Not Ye
+ t Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Tuesday\nStarting 
+ Episode: 1\nNext Airing (ET): Tuesday\, Apr 14\, 2026 10:00 AM EDT\nGenres:
+  Comedy\, Romance\, School\nTags: 😂 💘\nPlatform: Crunchyroll\nAniList: ht
+ tps://anilist.co/anime/194393\nDescription: In sixth grade\, childhood frie
+ nds Yukiya Asagi and Miku Sakura created a game with the objective...
+URL:https://anilist.co/anime/194393
+CATEGORIES:TV,Crunchyroll,Comedy,Romance,School
+RRULE:FREQ=WEEKLY;BYDAY=TU;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:205772-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260415T025600Z
+DTEND:20260415T032600Z
+SUMMARY:Candy Caries - Episode 1 [YouTube]
+DESCRIPTION:Title: Candy Caries\nFormat: TV\nStatus: Not Yet Released\nFreq
+ uency: Weekly\nDub/Sub: Sub\nWeekly Day: Tuesday\nStarting Episode: 1\nNext
+  Airing (ET): Tuesday\, Apr 14\, 2026 10:56 PM EDT\nGenres: Comedy\, Fantas
+ y\nTags: 😂\nPlatform: YouTube\nAniList: https://anilist.co/anime/205772\nD
+ escription: Ame is a child who loves sweets. But inside her mouth lived a c
+ avity named Caries! Caries calls A...
+URL:https://anilist.co/anime/205772
+CATEGORIES:TV,YouTube,Comedy,Fantasy
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:208352-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260416T070000Z
+DTEND:20260416T073000Z
+SUMMARY:Dandelion - Episode 1 [Netflix]
+DESCRIPTION:Title: Dandelion\nFormat: ONA\nStatus: Not Yet Released\nFreque
+ ncy: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStarting Episode: 1\nNext 
+ Airing (ET): Thursday\, Apr 16\, 2026 3:00 AM EDT\nGenres: Action\, Comedy\
+ , Supernatural\nTags: ⚔️ 😂 🔮\nPlatform: Netflix\nAniList: https://anilist
+ .co/anime/208352\nDescription: Dandelion follows Tetsuo Tanba and Misaki Ku
+ rogane\, members of the Japanese Angel Federation’s Se...
+URL:https://anilist.co/anime/208352
+CATEGORIES:ONA,Netflix,Action,Comedy,Supernatural
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=7
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:206003-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260416T150000Z
+DTEND:20260416T153000Z
+SUMMARY:Chimimouryou - Episode 1
+DESCRIPTION:Title: Chimimouryou\nFormat: OVA\nStatus: Not Yet Released\nFre
+ quency: Weekly\nWeekly Day: Thursday\nStarting Episode: 1\nNext Airing (ET)
+ : Thursday\, Apr 16\, 2026 11:00 AM EDT\nGenres: Hentai\nPlatform: Unknown\
+ nAniList: https://anilist.co/anime/206003\nDescription: (No synopsis yet.)
+URL:https://anilist.co/anime/206003
+CATEGORIES:OVA,Hentai
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=2
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:204349-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260423T150000Z
+DTEND:20260423T153000Z
+SUMMARY:Hyakushou Kizoku 3rd Season OVA - Episode 1
+DESCRIPTION:Title: Hyakushou Kizoku 3rd Season OVA\nFormat: OVA\nStatus: No
+ t Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStar
+ ting Episode: 1\nNext Airing (ET): Thursday\, Apr 23\, 2026 11:00 AM EDT\nG
+ enres: Comedy\, Slice of Life\, Shoujo\nTags: 😂 🍃\nPlatform: Unknown\nAni
+ List: https://anilist.co/anime/204349\nDescription: Episodes 13 and 14 of H
+ yakushou Kizoku 3rd Season bundled with the DVD release and 9th volume of..
+ .
+URL:https://anilist.co/anime/204349
+CATEGORIES:OVA,Comedy,Slice of Life,Shoujo
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=2
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:188035-single@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260423T150100Z
+DTEND:20260423T153100Z
+SUMMARY:Sound! Euphonium: The Final Movie - Episode 1
+DESCRIPTION:Title: Sound! Euphonium: The Final Movie\nFormat: Movie\nStatus
+ : Not Yet Released\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\n
+ Starting Episode: 1\nNext Airing (ET): Thursday\, Apr 23\, 2026 11:00 AM ED
+ T\nGenres: Drama\, Music\, Slice of Life\, Performing Arts\, School\nTags: 
+ 🎭 🎵 🍃\nPlatform: Unknown\nAniList: https://anilist.co/anime/188035\nDesc
+ ription: The music isn’t over yet! “Sound! Euphonium\, The Final Movie” is 
+ coming in 2026!
+URL:https://anilist.co/anime/188035
+CATEGORIES:Movie,Drama,Music,Slice of Life,Performing Arts,School
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:206840-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260423T150200Z
+DTEND:20260423T153200Z
+SUMMARY:Todo no Tsumari - Episode 1
+DESCRIPTION:Title: Todo no Tsumari\nFormat: OVA\nStatus: Not Yet Released\n
+ Frequency: Weekly\nWeekly Day: Thursday\nStarting Episode: 1\nNext Airing (
+ ET): Thursday\, Apr 23\, 2026 11:00 AM EDT\nGenres: Hentai\nPlatform: Unkno
+ wn\nAniList: https://anilist.co/anime/206840\nDescription: Despite all my h
+ ard work\, that guy... Mother Misako had fallen asleep\, face-down on the l
+ iving ro...
+URL:https://anilist.co/anime/206840
+CATEGORIES:OVA,Hentai
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:208314-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260429T150000Z
+DTEND:20260429T153000Z
+SUMMARY:Kyonyuu ga Futari Inai to Bokki Shinai Danna no Tame ni Tomodachi w
+ o Tsurete Kita Tsuma - Episode 1
+DESCRIPTION:Title: Kyonyuu ga Futari Inai to Bokki Shinai Danna no Tame ni 
+ Tomodachi wo Tsurete Kita Tsuma\nFormat: OVA\nStatus: Not Yet Released\nFre
+ quency: Weekly\nWeekly Day: Wednesday\nStarting Episode: 1\nNext Airing (ET
+ ): Wednesday\, Apr 29\, 2026 11:00 AM EDT\nGenres: Hentai\, Harem\nPlatform
+ : Unknown\nAniList: https://anilist.co/anime/208314\nDescription: Yuuto and
+  Sae\, newlyweds basking in the glow of their marriage\, seemed to be enjoy
+ ing blissful ne...
+URL:https://anilist.co/anime/208314
+CATEGORIES:OVA,Hentai,Harem
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:204356-single@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260502T083000Z
+DTEND:20260502T090000Z
+SUMMARY:My Hero Academia More - Episode 1 [Crunchyroll]
+DESCRIPTION:Title: My Hero Academia More\nFormat: Special\nStatus: Not Yet 
+ Released\nFrequency: Weekly\nDub/Sub: Dub/Sub\nWeekly Day: Saturday\nStarti
+ ng Episode: 1\nNext Airing (ET): Saturday\, May 2\, 2026 4:30 AM EDT\nGenre
+ s: Action\, Adventure\, School\, Super Power\, Shounen\nTags: ⚔️ 🧭\nPlatfo
+ rm: Crunchyroll\nAniList: https://anilist.co/anime/204356\nDescription: "Mo
+ re\," a new story by Kohei Horikoshi\, is being adapted into an anime! It t
+ ells the story of Dek...
+URL:https://anilist.co/anime/204356
+CATEGORIES:Special,Crunchyroll,Action,Adventure,School,Super Power,Shounen
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:194167-single@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260507T150000Z
+DTEND:20260507T153000Z
+SUMMARY:Love Live! Hasu no Sora Jogakuin School Idol Club: Bloom Garden Par
+ ty - Episode 1
+DESCRIPTION:Title: Love Live! Hasu no Sora Jogakuin School Idol Club: Bloom
+  Garden Party\nFormat: Movie\nStatus: Not Yet Released\nFrequency: Weekly\n
+ Dub/Sub: Sub\nWeekly Day: Thursday\nStarting Episode: 1\nNext Airing (ET): 
+ Thursday\, May 7\, 2026 11:00 AM EDT\nGenres: Music\, Slice of Life\, Idols
+  (Female)\, School\, Idols (Female)Music\nTags: 🎵 🍃\nPlatform: Unknown\nA
+ niList: https://anilist.co/anime/194167\nDescription: A 3DCG movie for Love
+  Live! Hasunosora Jogakuin School Idol Club.
+URL:https://anilist.co/anime/194167
+CATEGORIES:Movie,Music,Slice of Life,Idols (Female),School,Idols (Female)Mu
+ sic
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:178707-single@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260507T150100Z
+DTEND:20260507T153100Z
+SUMMARY:The Irregular at Magic High School The Movie: Yotsuba Succession Ar
+ c - Episode 1
+DESCRIPTION:Title: The Irregular at Magic High School The Movie: Yotsuba Su
+ ccession Arc\nFormat: Movie\nStatus: Not Yet Released\nFrequency: Weekly\nD
+ ub/Sub: Dub/Sub\nWeekly Day: Thursday\nStarting Episode: 1\nNext Airing (ET
+ ): Thursday\, May 7\, 2026 11:00 AM EDT\nGenres: Action\, Romance\, Sci-Fi\
+ , Supernatural\, Fantasy\, School\, Urban Fantasy\nTags: ⚔️ 💘 🚀 🔮\nPlatf
+ orm: Unknown\nAniList: https://anilist.co/anime/178707\nDescription: Movie 
+ adaptation of Mahouka Koukou no Rettousei's Yotsuba Succession Arc. The inv
+ itation has arri...
+URL:https://anilist.co/anime/178707
+CATEGORIES:Movie,Action,Romance,Sci-Fi,Supernatural,Fantasy,School,Urban Fa
+ ntasy
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:209981-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260528T150100Z
+DTEND:20260528T153100Z
+SUMMARY:Heart Mark Oome. - Episode 1
+DESCRIPTION:Title: Heart Mark Oome.\nFormat: OVA\nStatus: Not Yet Released\
+ nFrequency: Weekly\nWeekly Day: Thursday\nStarting Episode: 1\nNext Airing 
+ (ET): Thursday\, May 28\, 2026 11:00 AM EDT\nGenres: Hentai\nPlatform: Unkn
+ own\nAniList: https://anilist.co/anime/209981\nDescription: His step-sister
+  is an erotic manga artist. Reika usually relies on her step-brother\, Yuu\
+ , for sup...
+URL:https://anilist.co/anime/209981
+CATEGORIES:OVA,Hentai
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:179874-single@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260528T150200Z
+DTEND:20260528T153200Z
+SUMMARY:Mononoke: Hebigami - Episode 1
+DESCRIPTION:Title: Mononoke: Hebigami\nFormat: Movie\nStatus: Not Yet Relea
+ sed\nFrequency: Weekly\nDub/Sub: Sub\nWeekly Day: Thursday\nStarting Episod
+ e: 1\nNext Airing (ET): Thursday\, May 28\, 2026 11:00 AM EDT\nGenres: Fant
+ asy\, Horror\, Mystery\, Psychological\, Supernatural\, Suspense\, Adult Ca
+ st\, Historical\, Mythology\nTags: 🪄 👻 🕵️ 🧠 🔮\nPlatform: Unknown\nAniL
+ ist: https://anilist.co/anime/179874\nDescription: The third movie in the M
+ ononoke movie trilogy.
+URL:https://anilist.co/anime/179874
+CATEGORIES:Movie,Fantasy,Horror,Mystery,Psychological,Supernatural,Suspense
+ ,Adult Cast,Historical,Mythology
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:208264-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260528T150300Z
+DTEND:20260528T153300Z
+SUMMARY:Muchuu no Tou - Episode 1
+DESCRIPTION:Title: Muchuu no Tou\nFormat: OVA\nStatus: Not Yet Released\nFr
+ equency: Weekly\nWeekly Day: Thursday\nStarting Episode: 1\nNext Airing (ET
+ ): Thursday\, May 28\, 2026 11:00 AM EDT\nGenres: Hentai\nPlatform: Unknown
+ \nAniList: https://anilist.co/anime/208264\nDescription: Based on the eroti
+ c doujin game by Shiganai Atelier (シガナイアトリエ).
+URL:https://anilist.co/anime/208264
+CATEGORIES:OVA,Hentai
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:209982-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260528T150400Z
+DTEND:20260528T153400Z
+SUMMARY:Paihame Kazoku - Episode 1
+DESCRIPTION:Title: Paihame Kazoku\nFormat: OVA\nStatus: Not Yet Released\nF
+ requency: Weekly\nWeekly Day: Thursday\nStarting Episode: 1\nNext Airing (E
+ T): Thursday\, May 28\, 2026 11:00 AM EDT\nGenres: Hentai\nPlatform: Unknow
+ n\nAniList: https://anilist.co/anime/209982\nDescription: Mizuka\, desperat
+ e for some pocket money\, pretended to be working a part-time job again tod
+ ay\, hop...
+URL:https://anilist.co/anime/209982
+CATEGORIES:OVA,Hentai
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:208361-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260528T150500Z
+DTEND:20260528T153500Z
+SUMMARY:Seishidouin no Oshigoto The Animation - Episode 1
+DESCRIPTION:Title: Seishidouin no Oshigoto The Animation\nFormat: OVA\nStat
+ us: Not Yet Released\nFrequency: Weekly\nWeekly Day: Thursday\nStarting Epi
+ sode: 1\nNext Airing (ET): Thursday\, May 28\, 2026 11:00 AM EDT\nGenres: H
+ entai\nPlatform: Unknown\nAniList: https://anilist.co/anime/208361\nDescrip
+ tion: (No synopsis yet.)
+URL:https://anilist.co/anime/208361
+CATEGORIES:OVA,Hentai
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:208749-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260611T150000Z
+DTEND:20260611T153000Z
+SUMMARY:Nuki Nuki ♡ Zupposism - Episode 1
+DESCRIPTION:Title: Nuki Nuki ♡ Zupposism\nFormat: OVA\nStatus: Not Yet Rele
+ ased\nFrequency: Weekly\nWeekly Day: Thursday\nStarting Episode: 1\nNext Ai
+ ring (ET): Thursday\, Jun 11\, 2026 11:00 AM EDT\nGenres: Hentai\nPlatform:
+  Unknown\nAniList: https://anilist.co/anime/208749\nDescription: Episode 1 
+ Tonari no Elf Mama (part 1) It’s been a few years since the treaty of frien
+ dship was si...
+URL:https://anilist.co/anime/208749
+CATEGORIES:OVA,Hentai
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:209873-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260625T150000Z
+DTEND:20260625T153000Z
+SUMMARY:Hamehara - Episode 1
+DESCRIPTION:Title: Hamehara\nFormat: OVA\nStatus: Not Yet Released\nFrequen
+ cy: Weekly\nWeekly Day: Thursday\nStarting Episode: 1\nNext Airing (ET): Th
+ ursday\, Jun 25\, 2026 11:00 AM EDT\nGenres: Hentai\nPlatform: Unknown\nAni
+ List: https://anilist.co/anime/209873\nDescription: “That's sexual harassme
+ nt! I've told you that before! I'll sue you!” Ayaka Mizukami\, a member of.
+ ..
+URL:https://anilist.co/anime/209873
+CATEGORIES:OVA,Hentai
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:210116-weekly@otakusync
+DTSTAMP:20260407T012658Z
+DTSTART:20260625T150100Z
+DTEND:20260625T153100Z
+SUMMARY:Kare no Shiranai Himitsu wo Irete. The Animation - Episode 1
+DESCRIPTION:Title: Kare no Shiranai Himitsu wo Irete. The Animation\nFormat
+ : OVA\nStatus: Not Yet Released\nFrequency: Weekly\nWeekly Day: Thursday\nS
+ tarting Episode: 1\nNext Airing (ET): Thursday\, Jun 25\, 2026 11:00 AM EDT
+ \nGenres: Hentai\nPlatform: Unknown\nAniList: https://anilist.co/anime/2101
+ 16\nDescription: It had been two months since they started dating\, but Yui
+  and Naoya still weren’t used to being a...
+URL:https://anilist.co/anime/210116
+CATEGORIES:OVA,Hentai
+RRULE:FREQ=WEEKLY;BYDAY=TH;COUNT=13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anime reminder
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
